@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(python3:*)",
+      "Bash(pip3 list:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
